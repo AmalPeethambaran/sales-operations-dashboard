@@ -12,6 +12,9 @@ End-to-end retail sales analysis using Python & Tableau.
 - Tables sub-category has -17K loss
 - California dominates with 457K in sales
 - Q4 consistently outperforms all quarters
+  
+## Live Interactive Dashboard
+🔗 [View on Tableau Public](https://public.tableau.com/app/profile/amal.peethambaran/viz/Tableau_Viz_17760995201240/SalesOperationsDashboard)
 
 ## Files
 - superstore_analysis.ipynb — Main analysis notebook
